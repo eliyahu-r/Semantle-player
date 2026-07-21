@@ -1,0 +1,22 @@
+# Ignore secrets
+.env
+*.env
+p.env/
+
+# Ignore large ML weights & embeddings
+*.safetensors
+*.bin
+*.pt
+*.npy
+*.dat
+*.model
+
+# Ignore raw data and encoded chunks/matrices
+data/
+code/encoding/w2v-model/
+
+# Ignore PyCharm & Environments
+.idea/
+.venv/
+venv/
+__pycache__/

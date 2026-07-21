@@ -1,0 +1,41 @@
+Query: information about refugee camps in gaza
+
+LLM Response:
+=== Chunk 1 ===
+The provided text mentions several refugee camps in Gaza:
+
+* **Bureij and Maghazi refugee camps:** These camps in central Gaza were the targets of Israeli ground and air attacks that killed at least 15 people. 
+* **Rafah refugee camp:** This camp was also attacked by Israel, resulting in the deaths of dozens of Palestinians.
+* **Nuseirat refugee camp:**  Israeli forces attacked this camp in central Gaza, injuring three journalists, one seriously. 
+
+
+The text highlights the vulnerability of these refugee camps to Israeli military action, resulting in significant casualties and injuries. 
+
+**Citations:**
+
+* "At least 15 people have been killed in israeli ground and air attacks on the bureij and maghazi refugee camps in central gaza" - This quote identifies Bureij and Maghazi as refugee camps in central Gaza that were attacked by Israel.
+* "israel kills dozens in attack on rafah refugee camp" - This quote identifies Rafah as a refugee camp that was attacked by Israel.
+* "three journalists have been injured, one seriously, in an israeli attack at the nuseirat refugee camp in central gaza" - This quote identifies Nuseirat as a refugee camp in central Gaza that was attacked by Israel.
+----------------------------------------
+
+=== Chunk 2 ===
+The provided text mentions several refugee camps in Gaza:
+
+* **Nuseirat refugee camp:**  This camp was the site of an Israeli attack that injured three journalists, one seriously. 
+* **Bureij refugee camp:** This camp was targeted in Israeli ground and air attacks, resulting in at least 15 fatalities.
+* **Maghazi refugee camp:** Similar to Bureij, Maghazi was also targeted in Israeli ground and air attacks, contributing to the 15 reported deaths.
+
+
+Citations:
+
+* "three journalists have been injured, one seriously, in an israeli attack at the nuseirat refugee camp in central gaza" - This quote directly identifies Nuseirat refugee camp as a location in Gaza that was attacked.
+* "at least 15 people have been killed in israeli ground and air attacks on the bureij and maghazi refugee camps in central gaza" - This quote explicitly names Bureij and Maghazi refugee camps as targets of Israeli attacks in Gaza.
+----------------------------------------
+
+=== Chunk 3 ===
+I don't know. 
+
+
+Citations: 
+I cannot find any information about refugee camps in Gaza in the provided text.
+----------------------------------------
